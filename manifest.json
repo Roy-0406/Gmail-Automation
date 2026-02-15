@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Nyro",
+  "version": "0.3",
+  "permissions": [
+    "identity",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "Nyro-icon.png",
+      "48": "Nyro-icon.png",
+      "128": "Nyro-icon.png"
+  }
+  },
+  "oauth2": {
+    "client_id": "493125763031-nh1iqhj2gd6he83cq7k54j7vi56inei3.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.modify",
+      "https://www.googleapis.com/auth/calendar.events"
+    ]
+  }
+}

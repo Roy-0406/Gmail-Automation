@@ -1,0 +1,243 @@
+body {
+  margin: 0;
+  background: #f9fafb;
+  color: #111;
+  width: 540px;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  background: rgb(22, 22, 22);
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.popup-container {
+  background: rgb(22, 22, 22);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  width: 90%;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+
+button {
+  width: 49%;
+  margin-top: 0px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+h3{
+    font-size: 20px;
+    color: white;
+}
+
+.support p{
+    font-size: 16px;
+    color: white;
+}
+
+.support a{
+    font-size: 16px;
+    color: #9db4ff;
+}
+
+.support{
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+
+p{
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.switch input { 
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2563eb;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2563eb;
+}
+
+input:checked + .slider:before {
+  transform: translateX(18px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+
+#status {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+
+
+
+
+
+/* ----- Header area ----- */
+.header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 15px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #181818;
+    border: 1px solid #2a2a2a;
+}
+
+.header-icon {
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    align-items: center;
+    gap: 12px;
+}
+
+.header h3{
+  margin: 0;
+  padding: 15px 0px 15px 0px;
+}
+
+.header-logo {
+    width: 25px;
+    height: 25px;
+    border-radius: 0px;
+    padding-left:20px;
+}
+
+.options{
+  width: 35px;
+  height: 35px;
+  background-color: rgb(41, 41, 41);
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.header-options-icon{
+  height: 15px;
+  width: 15px;
+}
+
+/* ----- Grid Menu Cards ----- */
+.menu-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.menu-card {
+    background: #181818;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #2a2a2a;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.25s ease;
+}
+
+.menu-card:hover {
+    background: #1f1f1f;
+    transform: translateY(-2px);
+}
+
+.menu-card-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.menu-card-desc {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 12px;
+}
+
+/* Button inside cards (compact) */
+.menu-card button {
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+    background: #2563eb;
+    border-radius: 6px;
+}
